@@ -1,4 +1,4 @@
-<img width="1854" height="913" alt="image" src="https://github.com/user-attachments/assets/082ae74a-d6f6-4b43-be39-57923e64a8e0" /># PRAKTIKUM-PEMROGRAMAN-WEB-TA-3
+# PRAKTIKUM-PEMROGRAMAN-WEB-TA-3
 # 🌐 SkyNetic - Solusi Digital Modern
 
 SkyNetic adalah landing page responsif yang dirancang untuk perusahaan teknologi modern.  
@@ -39,7 +39,7 @@ Pengunjung dapat mengirim informasi seperti:
 - Email  
 - Pesan  
 
-### ✅ 5. Footer Profesional  
+### ✅ 5. Footer 
 Berisi informasi hak cipta dan tautan ke sosial media.
 
 ---
