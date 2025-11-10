@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyNetic - Solusi Digital Modern</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gradient-to-br from-blue-100 via-indigo-100 to-purple-100 text-gray-800 font-sans flex flex-col min-h-screen">
+
+  <!-- ✅ NAVBAR -->
+  <nav class="bg-indigo-600 text-white shadow fixed w-full top-0 z-50 border-b border-indigo-700">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold">SkyNetic</h1>
+      <ul class="hidden md:flex space-x-8 font-medium">
+        <li><a href="#home" class="hover:text-yellow-200">Beranda</a></li>
+        <li><a href="#solutions" class="hover:text-yellow-200">Solusi</a></li>
+        <li><a href="#about" class="hover:text-yellow-200">Tentang</a></li>
+        <li><a href="#contact" class="hover:text-yellow-200">Kontak</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="flex-grow pt-20">
+
+    <!-- ✅ HERO -->
+    <section id="home" class="h-screen flex flex-col md:flex-row items-center justify-center px-8">
+      <div class="md:w-1/2 space-y-6 text-center md:text-left">
+        <h1 class="text-5xl font-extrabold text-indigo-900 leading-tight">Bangun Masa Depan Digital Bersama Kami</h1>
+        <p class="text-lg text-gray-700 max-w-md mx-auto md:mx-0">
+          Kami memberikan solusi teknologi yang membuat bisnis Anda tumbuh lebih cepat dan efisien.
+        </p>
+        <a href="#solutions" class="inline-block bg-indigo-700 text-white font-semibold py-3 px-8 rounded-lg hover:bg-indigo-800 transition">
+          Jelajahi Solusi
+        </a>
+      </div>
+
+      <div class="md:w-1/2 flex justify-center mt-10 md:mt-0">
+        <img src="https://img.freepik.com/free-photo/ai-cloud-computing-technology_53876-125783.jpg" alt="Hero Image" class="rounded-xl shadow-lg w-96 md:w-[450px]">
+      </div>
+    </section>
+
+    <!-- ✅ SOLUTIONS -->
+    <section id="solutions" class="min-h-screen flex flex-col md:flex-row items-center justify-center px-8 bg-gradient-to-r from-indigo-200 via-blue-100 to-purple-200">
+      <div class="md:w-1/2 flex justify-center mb-10 md:mb-0">
+        <img src="https://img.freepik.com/free-photo/people-analyzing-growth-charts_23-2148864413.jpg" alt="Solutions Image" class="rounded-xl shadow-lg w-96 md:w-[430px]">
+      </div>
+
+      <div class="md:w-1/2 space-y-6 text-center md:text-left">
+        <h2 class="text-4xl font-bold text-indigo-900">Solusi Unggulan Kami</h2>
+        <p class="text-gray-700 text-lg">
+          Kami menghadirkan tiga solusi utama untuk membantu bisnis Anda:
+        </p>
+
+        <ul class="space-y-4 text-gray-800">
+          <li>💡 <b>Otomasi Bisnis:</b> Kurangi pekerjaan manual dengan sistem cerdas.</li>
+          <li>☁️ <b>Cloud Services:</b> Akses data Anda kapan pun dan di mana pun.</li>
+          <li>🛡️ <b>Keamanan Digital:</b> Perlindungan data menggunakan sistem enkripsi terkini.</li>
+        </ul>
+
+        <a href="#contact" class="inline-block mt-4 bg-indigo-700 text-white font-semibold py-3 px-8 rounded-lg hover:bg-indigo-800 transition">
+          Hubungi Sekarang
+        </a>
+      </div>
+    </section>
+
+    <!-- ✅ ABOUT -->
+    <section id="about" class="min-h-screen flex flex-col md:flex-row items-center justify-center px-8 bg-gradient-to-r from-purple-100 via-pink-100 to-indigo-100">
+      <div class="md:w-1/2 flex justify-center mb-8 md:mb-0">
+        <img src="https://img.freepik.com/free-photo/abstract-network-connection-background_34629-749.jpg" alt="About Image" class="rounded-xl shadow-lg w-96 md:w-[430px]">
+      </div>
+
+      <div class="md:w-1/2 md:pl-12 text-center md:text-left space-y-5">
+        <h2 class="text-4xl font-bold text-indigo-900">Tentang SkyNetic</h2>
+        <p class="text-gray-700 text-lg leading-relaxed">
+          SkyNetic adalah perusahaan teknologi berbasis inovasi yang berfokus pada solusi digital, cloud, dan AI.
+          Kami membantu perusahaan bertransformasi ke arah digital yang lebih aman dan efisien.
+        </p>
+        <div class="bg-white bg-opacity-60 p-5 rounded-lg shadow border border-indigo-200">
+          <p class="text-gray-800 text-sm">
+            🌟 Fokus pada efisiensi dan keamanan <br>
+            💼 Berpengalaman di lebih dari 50 proyek <br>
+            🤝 Komitmen pada kepuasan klien
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ✅ CONTACT -->
+    <section id="contact" class="flex flex-col md:flex-row items-center justify-center px-8 py-16 bg-gradient-to-r from-indigo-200 via-blue-100 to-purple-200">
+      <!-- Form -->
+      <div class="md:w-1/2 bg-white bg-opacity-70 p-10 rounded-2xl shadow-xl border border-indigo-200 mb-10 md:mb-0">
+        <h2 class="text-3xl font-bold text-indigo-900 mb-6">Hubungi Tim Kami</h2>
+        <form class="space-y-6">
+          <div>
+            <label class="text-gray-800 font-medium">Nama</label>
+            <input type="text" placeholder="Nama lengkap Anda"
+              class="w-full mt-2 p-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+          </div>
+
+          <div>
+            <label class="text-gray-800 font-medium">Email</label>
+            <input type="email" placeholder="Alamat email aktif"
+              class="w-full mt-2 p-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+          </div>
+
+          <div>
+            <label class="text-gray-800 font-medium">Pesan</label>
+            <textarea rows="4" placeholder="Tulis pesan Anda..."
+              class="w-full mt-2 p-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-indigo-500 focus:outline-none"></textarea>
+          </div>
+
+          <button class="w-full bg-indigo-700 text-white py-3 rounded-lg font-semibold hover:bg-indigo-800 transition">
+            Kirim Pesan
+          </button>
+        </form>
+      </div>
+
+      <!-- Info -->
+      <div class="md:w-1/2 md:pl-12 text-center md:text-left space-y-6">
+        <h3 class="text-3xl font-bold text-indigo-900">Informasi Kantor</h3>
+        <p class="text-gray-700 text-lg leading-relaxed">
+          Kami siap membantu Anda setiap hari kerja pukul 08.00–17.00 WIB.
+        </p>
+        <div class="bg-white bg-opacity-70 p-6 rounded-lg shadow border border-indigo-200 space-y-3">
+          <p>📞 <b>Telepon:</b> (021) 555-9988</p>
+          <p>✉️ <b>Email:</b> hello@skynetic.co.id</p>
+          <p>📍 <b>Alamat:</b> Jl. Teknologi No. 45, Bandung</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ✅ FOOTER -->
+  <footer class="bg-indigo-700 text-white text-center py-5 mt-auto fixed bottom-0 left-0 w-full border-t border-indigo-900">
+    <p>© 2024 SkyNetic • Inovasi Digital Tanpa Batas</p>
+    <div class="mt-2 space-x-4 text-sm">
+      <a href="#" class="hover:text-yellow-300">Instagram</a>
+      <a href="#" class="hover:text-yellow-300">LinkedIn</a>
+      <a href="#" class="hover:text-yellow-300">GitHub</a>
+    </div>
+  </footer>
+
+</body>
+</html>
